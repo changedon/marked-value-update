@@ -1,0 +1,4 @@
+{
+  "/deposit/rate": "ecb-deposit-facility-rate",
+  "/deposit/since": "ecb-deposit-facility-rate:since"
+}

@@ -1,0 +1,21 @@
+name: marked-values
+on:
+  schedule:
+    - cron: "20 7 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  update:
+    # The schedule runs in your copy, not in the template itself.
+    if: github.event_name != 'schedule' || github.repository != 'changedon/marked-value-update'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: changedon/changedon@fa26dffbfd671f549edc139741d70506afb237de # after v1.0.1
