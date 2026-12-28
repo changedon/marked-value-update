@@ -2,7 +2,7 @@
 export const vat = {
 	// changedon-list: eu-standard-vat-rates
 	DE: 19,
-	EE: 22,
+	EE: 24,
 	FR: 20,
 	IT: 22,
 	// changedon-end
