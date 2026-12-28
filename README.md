@@ -24,10 +24,11 @@ In an existing project, copy the workflow and mark your own values.
 | --- | --- | --- |
 | `example/pay.js` | French minimum wage, left at 12.31 on purpose | [a pull request](https://github.com/changedon/marked-value-update/pulls) to 12.51 |
 | `example/pay.js` | United Kingdom minimum wage, 12.71 | a draft to 13.21, announced for 1 April 2027 |
+| `example/vat.js` | the list `eu-standard-vat-rates`, Estonia left at 22 on purpose | a pull request to 24 |
 | `example/rates.json` | European Central Bank deposit rate and the day it runs from, named in `example/rates.changedon.json` | up to date |
 | `example/page.md` | French disability allowance, written `1 041,59 €` | up to date |
 
-These two pull requests stay open here as examples.
+These three pull requests stay open here as examples.
 
 ## Find a reference code
 
