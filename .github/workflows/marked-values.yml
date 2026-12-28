@@ -18,4 +18,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: changedon/changedon@e858e052bf80b99be40b71df270ed8b38f5926d4 # after v1.0.1
+      - uses: changedon/changedon@2d85a496f7e42ce477519756cc35f6b72d6d892f # after v1.0.1
