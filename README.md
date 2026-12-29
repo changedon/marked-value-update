@@ -36,7 +36,7 @@ These three pull requests stay open here as examples.
 npx -y changedon check_reference_value reference="minimum wage"
 ```
 
-What may be marked, how, and when nothing is written: [Mark a fact](https://github.com/changedon/changedon#mark-a-fact).
+What may be marked, how, and when nothing is written: [Mark a fact](https://github.com/changedon/changedon/blob/main/docs/action.md#mark-a-fact).
 
 Workflows do not start by themselves on a pull request opened with the default token. To have your checks run on it, give the action a `token` of your own.
 
