@@ -18,6 +18,8 @@ export const SMIC = 12.31; // changedon: fr-smic-hourly-gross
 
 In an existing project, copy the workflow and mark your own values.
 
+`AGENTS.md` asks a coding agent (Claude Code, Codex, Cursor) that adds an official number to read it on changedon.com, to mark it and to run `npx -y changedon check`. Delete the file if you do not want that rule.
+
 ## What the example holds
 
 | File | Marked | On 28 December 2026 |
